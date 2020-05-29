@@ -36,7 +36,7 @@ Video of it in action
 ![05-RDMAcase-noCover-noRDMA-noPi.jpg](images/05-RDMAcase-noCover-noRDMA-noPi.jpg)
 
 https://github.com/SkullKill/RDMA-PCB/blob/master/Case/RDMAcase-MecanicalDrawing-V1.0.pdf
-(https://github.com/SkullKill/RDMA-PCB/wiki/images/RDMAcase-MecanicalDrawing-V1.0.jpg)
+![RDMAcase-MecanicalDrawing-V1.0.jpg](images/RDMAcase-MecanicalDrawing-V1.0.jpg)
 
 # Web Interface
 
