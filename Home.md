@@ -1,6 +1,7 @@
 Welcome to the RDMA-PCB wiki!
 
 
+Video of it in action
 [![Video of it in action](https://img.youtube.com/vi/Ym4e5IUdtps/0.jpg)](https://youtu.be/Ym4e5IUdtps)
 
 
@@ -72,11 +73,11 @@ Welcome to the RDMA-PCB wiki!
 
 # PCB Physical
 
-16-RDMA - PCBtest-01.jpg
-![16-RDMA - PCBtest-01.jpg](images/16-RDMA - PCBtest-01.jpg)
+16-RDMA-PCBtest-01.jpg
+![16-RDMA-PCBtest-01.jpg](images/16-RDMA-PCBtest-01.jpg)
 
-17-RDMA - PCBtest-02.jpg
-![17-RDMA - PCBtest-02.jpg](images/17-RDMA - PCBtest-02.jpg)
+17-RDMA-PCBtest-02.jpg
+![17-RDMA-PCBtest-02.jpg](images/17-RDMA-PCBtest-02.jpg)
 
 # Wiring
 
