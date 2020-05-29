@@ -73,11 +73,11 @@ Video of it in action
 
 # PCB Physical
 
-16-RDMA - PCBtest-01.jpg
-![16-RDMA - PCBtest-01.jpg](images/16-RDMA - PCBtest-01.jpg)
+16-RDMA-PCBtest-01.jpg
+![16-RDMA-PCBtest-01.jpg](images/16-RDMA-PCBtest-01.jpg)
 
-17-RDMA - PCBtest-02.jpg
-![17-RDMA - PCBtest-02.jpg](images/17-RDMA - PCBtest-02.jpg)
+17-RDMA-PCBtest-02.jpg
+![17-RDMA-PCBtest-02.jpg](images/17-RDMA-PCBtest-02.jpg)
 
 # Wiring
 
